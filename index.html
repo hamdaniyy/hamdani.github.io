@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Welcome to My Website – Muh Rizki Hamdani</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero-bg" src="gambar/hutan2.jpg" alt="">
+  <div class="top"><div><a href="#profil">Profil</a><a href="#galeri">Galeri</a></div></div>
+  <div class="hello">Halo, selamat datang 👋</div>
+  <h1>Welcome to <em>My</em> Website</h1>
+  <p>Saya Muh Rizki Hamdani. Di sini kamu bisa kenalan dengan saya, melihat hobi saya, dan menjelajahi galeri foto perjalanan saya.</p>
+  <a class="btn" href="#profil">Kenalan dulu ↓</a>
+  <div class="name">MUH RIZKI HAMDANI</div>
+</header>
+
+<main>
+<section class="wrap profil" id="profil">
+  <div class="pic"><img src="gambar/profil.jpg" alt="Foto profil Muh Rizki Hamdani"></div>
+  <div>
+    <h2>Profil</h2>
+    <div class="nm">MUH RIZKI HAMDANI</div>
+    <p>Saya suka menikmati secangkir kopi, berjalan di alam terbuka, dan mengabadikan momen lewat foto. Setiap perjalanan selalu punya cerita yang ingin saya simpan.</p>
+    <ul class="hobi">
+      <li><span>📷</span><div>Fotografi<small>Mengabadikan momen</small></div></li>
+      <li><span>🥾</span><div>Hiking<small>Hutan &amp; pegunungan</small></div></li>
+      <li><span>☕</span><div>Ngopi<small>Santai bareng teman</small></div></li>
+      <li><span>🏖️</span><div>Traveling<small>Pantai &amp; alam</small></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap galeri" id="galeri">
+  <h2>Galeri foto</h2>
+  <p class="sub">Klik foto untuk memperbesar.</p>
+  <div class="grid">
+    <button><img src="gambar/hutan2.jpg" alt="Berpayung di hutan" loading="lazy"><span>Berpayung di hutan</span></button>
+    <button><img src="gambar/malam.jpg" alt="Ngopi di malam hari" loading="lazy"><span>Ngopi di malam hari</span></button>
+    <button><img src="gambar/pantai1.jpg" alt="Berjalan di pantai" loading="lazy"><span>Berjalan di pantai</span></button>
+    <button><img src="gambar/hutan1.jpg" alt="Hutan berkabut" loading="lazy"><span>Hutan berkabut</span></button>
+    <button><img src="gambar/profil.jpg" alt="Santai di kafe" loading="lazy"><span>Santai di kafe</span></button>
+    <button><img src="gambar/pantai2.jpg" alt="Berdiri di tepi pantai" loading="lazy"><span>Di tepi pantai</span></button>
+  </div>
+</section>
+</main>
+
+<footer><h3>Terima kasih sudah berkunjung</h3>© Muh Rizki Hamdani</footer>
+
+<div id="lb" role="dialog" aria-label="Foto diperbesar"><img alt=""></div>
+<script src="script.js"></script>
+</body>
+</html>
